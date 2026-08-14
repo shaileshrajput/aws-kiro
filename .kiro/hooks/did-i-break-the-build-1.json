@@ -1,0 +1,16 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "Did I break the build?",
+      "trigger": "PostFileSave",
+      "action": {
+        "type": "command",
+        "command": "dotnet build"
+      },
+      "description": "This will compile the project immediate while file save happens, instead of ten minutes later manually.",
+      "matcher": "\\.cs$",
+      "enabled": true
+    }
+  ]
+}

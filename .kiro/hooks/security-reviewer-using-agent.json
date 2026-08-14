@@ -1,0 +1,16 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "Security reviewer using Agent",
+      "trigger": "PostFileSave",
+      "action": {
+        "type": "agent",
+        "prompt": "Review only the changes I just made against .kiro/steering/security-owasp.md.\nReport findings as: severity, CWE ID, file:line, evidence, suggested fix.\nReport only. Do NOT change any code."
+      },
+      "description": "Controllers are where user input enters your system. That's where security bugs actually live. Reviewing OWASP issues.",
+      "matcher": ".*Controllers/.*Controller\\.cs$",
+      "enabled": true
+    }
+  ]
+}

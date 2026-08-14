@@ -1,0 +1,261 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "1. Write bug condition exploration test for weak algorithms": [
+      {
+        "executionId": "3a0dbe01-366d-40c0-85db-87f1516ceb31",
+        "chatSessionId": "sess_76752477-5252-4f6d-8557-ddaed09dfce2",
+        "timestamp": 1786621816772
+      },
+      {
+        "executionId": "3a0dbe01-366d-40c0-85db-87f1516ceb31",
+        "chatSessionId": "sess_76752477-5252-4f6d-8557-ddaed09dfce2",
+        "timestamp": 1786621827736
+      },
+      {
+        "executionId": "3a0dbe01-366d-40c0-85db-87f1516ceb31",
+        "chatSessionId": "sess_76752477-5252-4f6d-8557-ddaed09dfce2",
+        "timestamp": 1786622507029
+      }
+    ],
+    "2. Write preservation property tests for non-buggy behavior": [
+      {
+        "executionId": "3a0dbe01-366d-40c0-85db-87f1516ceb31",
+        "chatSessionId": "sess_76752477-5252-4f6d-8557-ddaed09dfce2",
+        "timestamp": 1786621817140
+      },
+      {
+        "executionId": "3a0dbe01-366d-40c0-85db-87f1516ceb31",
+        "chatSessionId": "sess_76752477-5252-4f6d-8557-ddaed09dfce2",
+        "timestamp": 1786622511282
+      },
+      {
+        "executionId": "3a0dbe01-366d-40c0-85db-87f1516ceb31",
+        "chatSessionId": "sess_76752477-5252-4f6d-8557-ddaed09dfce2",
+        "timestamp": 1786622841265
+      }
+    ],
+    "3.1 Update `EncryptionService.CreatePasswordHash` method": [
+      {
+        "executionId": "3a0dbe01-366d-40c0-85db-87f1516ceb31",
+        "chatSessionId": "sess_76752477-5252-4f6d-8557-ddaed09dfce2",
+        "timestamp": 1786621817495
+      },
+      {
+        "executionId": "3a0dbe01-366d-40c0-85db-87f1516ceb31",
+        "chatSessionId": "sess_76752477-5252-4f6d-8557-ddaed09dfce2",
+        "timestamp": 1786622847327
+      },
+      {
+        "executionId": "3a0dbe01-366d-40c0-85db-87f1516ceb31",
+        "chatSessionId": "sess_76752477-5252-4f6d-8557-ddaed09dfce2",
+        "timestamp": 1786622971564
+      }
+    ],
+    "3.2 Verify bug condition exploration test now passes": [
+      {
+        "executionId": "3a0dbe01-366d-40c0-85db-87f1516ceb31",
+        "chatSessionId": "sess_76752477-5252-4f6d-8557-ddaed09dfce2",
+        "timestamp": 1786621817738
+      },
+      {
+        "executionId": "3a0dbe01-366d-40c0-85db-87f1516ceb31",
+        "chatSessionId": "sess_76752477-5252-4f6d-8557-ddaed09dfce2",
+        "timestamp": 1786622982249
+      },
+      {
+        "executionId": "3a0dbe01-366d-40c0-85db-87f1516ceb31",
+        "chatSessionId": "sess_76752477-5252-4f6d-8557-ddaed09dfce2",
+        "timestamp": 1786623373297
+      }
+    ],
+    "3.3 Verify preservation tests still pass": [
+      {
+        "executionId": "3a0dbe01-366d-40c0-85db-87f1516ceb31",
+        "chatSessionId": "sess_76752477-5252-4f6d-8557-ddaed09dfce2",
+        "timestamp": 1786621817872
+      },
+      {
+        "executionId": "3a0dbe01-366d-40c0-85db-87f1516ceb31",
+        "chatSessionId": "sess_76752477-5252-4f6d-8557-ddaed09dfce2",
+        "timestamp": 1786623380394
+      },
+      {
+        "executionId": "3a0dbe01-366d-40c0-85db-87f1516ceb31",
+        "chatSessionId": "sess_76752477-5252-4f6d-8557-ddaed09dfce2",
+        "timestamp": 1786623921742
+      }
+    ],
+    "4.1 Verify all tests pass": [
+      {
+        "executionId": "3a0dbe01-366d-40c0-85db-87f1516ceb31",
+        "chatSessionId": "sess_76752477-5252-4f6d-8557-ddaed09dfce2",
+        "timestamp": 1786621818051
+      },
+      {
+        "executionId": "3a0dbe01-366d-40c0-85db-87f1516ceb31",
+        "chatSessionId": "sess_76752477-5252-4f6d-8557-ddaed09dfce2",
+        "timestamp": 1786623927083
+      },
+      {
+        "executionId": "3a0dbe01-366d-40c0-85db-87f1516ceb31",
+        "chatSessionId": "sess_76752477-5252-4f6d-8557-ddaed09dfce2",
+        "timestamp": 1786624052862
+      }
+    ],
+    "4.2 Update code documentation": [
+      {
+        "executionId": "3a0dbe01-366d-40c0-85db-87f1516ceb31",
+        "chatSessionId": "sess_76752477-5252-4f6d-8557-ddaed09dfce2",
+        "timestamp": 1786621818173
+      },
+      {
+        "executionId": "3a0dbe01-366d-40c0-85db-87f1516ceb31",
+        "chatSessionId": "sess_76752477-5252-4f6d-8557-ddaed09dfce2",
+        "timestamp": 1786624056995
+      },
+      {
+        "executionId": "3a0dbe01-366d-40c0-85db-87f1516ceb31",
+        "chatSessionId": "sess_76752477-5252-4f6d-8557-ddaed09dfce2",
+        "timestamp": 1786631285503
+      }
+    ],
+    "4.3 Verify no breaking API changes": [
+      {
+        "executionId": "3a0dbe01-366d-40c0-85db-87f1516ceb31",
+        "chatSessionId": "sess_76752477-5252-4f6d-8557-ddaed09dfce2",
+        "timestamp": 1786621818335
+      },
+      {
+        "executionId": "3a0dbe01-366d-40c0-85db-87f1516ceb31",
+        "chatSessionId": "sess_76752477-5252-4f6d-8557-ddaed09dfce2",
+        "timestamp": 1786631291483
+      },
+      {
+        "executionId": "3a0dbe01-366d-40c0-85db-87f1516ceb31",
+        "chatSessionId": "sess_76752477-5252-4f6d-8557-ddaed09dfce2",
+        "timestamp": 1786631561738
+      }
+    ],
+    "4.4 Document known limitations": [
+      {
+        "executionId": "3a0dbe01-366d-40c0-85db-87f1516ceb31",
+        "chatSessionId": "sess_76752477-5252-4f6d-8557-ddaed09dfce2",
+        "timestamp": 1786621818484
+      },
+      {
+        "executionId": "3a0dbe01-366d-40c0-85db-87f1516ceb31",
+        "chatSessionId": "sess_76752477-5252-4f6d-8557-ddaed09dfce2",
+        "timestamp": 1786631568133
+      },
+      {
+        "executionId": "3a0dbe01-366d-40c0-85db-87f1516ceb31",
+        "chatSessionId": "sess_76752477-5252-4f6d-8557-ddaed09dfce2",
+        "timestamp": 1786631770216
+      }
+    ],
+    "4.5.1 Code change is minimal (single conditional block)": [
+      {
+        "executionId": "3a0dbe01-366d-40c0-85db-87f1516ceb31",
+        "chatSessionId": "sess_76752477-5252-4f6d-8557-ddaed09dfce2",
+        "timestamp": 1786621818622
+      },
+      {
+        "executionId": "3a0dbe01-366d-40c0-85db-87f1516ceb31",
+        "chatSessionId": "sess_76752477-5252-4f6d-8557-ddaed09dfce2",
+        "timestamp": 1786631780670
+      },
+      {
+        "executionId": "3a0dbe01-366d-40c0-85db-87f1516ceb31",
+        "chatSessionId": "sess_76752477-5252-4f6d-8557-ddaed09dfce2",
+        "timestamp": 1786632015450
+      }
+    ],
+    "4.5.2 No modifications to unrelated encryption/decryption logic": [
+      {
+        "executionId": "3a0dbe01-366d-40c0-85db-87f1516ceb31",
+        "chatSessionId": "sess_76752477-5252-4f6d-8557-ddaed09dfce2",
+        "timestamp": 1786621818855
+      },
+      {
+        "executionId": "3a0dbe01-366d-40c0-85db-87f1516ceb31",
+        "chatSessionId": "sess_76752477-5252-4f6d-8557-ddaed09dfce2",
+        "timestamp": 1786632021281
+      }
+    ],
+    "4.5.3 No changes to public API contracts": [
+      {
+        "executionId": "3a0dbe01-366d-40c0-85db-87f1516ceb31",
+        "chatSessionId": "sess_76752477-5252-4f6d-8557-ddaed09dfce2",
+        "timestamp": 1786621819063
+      },
+      {
+        "executionId": "3a0dbe01-366d-40c0-85db-87f1516ceb31",
+        "chatSessionId": "sess_76752477-5252-4f6d-8557-ddaed09dfce2",
+        "timestamp": 1786632021717
+      }
+    ],
+    "4.5.4 All tests pass (exploration + preservation + full test suite)": [
+      {
+        "executionId": "3a0dbe01-366d-40c0-85db-87f1516ceb31",
+        "chatSessionId": "sess_76752477-5252-4f6d-8557-ddaed09dfce2",
+        "timestamp": 1786621819206
+      },
+      {
+        "executionId": "3a0dbe01-366d-40c0-85db-87f1516ceb31",
+        "chatSessionId": "sess_76752477-5252-4f6d-8557-ddaed09dfce2",
+        "timestamp": 1786632021896
+      }
+    ],
+    "4.5.5 Security requirement (CWE-327) is satisfied": [
+      {
+        "executionId": "3a0dbe01-366d-40c0-85db-87f1516ceb31",
+        "chatSessionId": "sess_76752477-5252-4f6d-8557-ddaed09dfce2",
+        "timestamp": 1786621819357
+      },
+      {
+        "executionId": "3a0dbe01-366d-40c0-85db-87f1516ceb31",
+        "chatSessionId": "sess_76752477-5252-4f6d-8557-ddaed09dfce2",
+        "timestamp": 1786632022214
+      }
+    ],
+    "4.5.6 Backward compatibility maintained (existing code continues to work)": [
+      {
+        "executionId": "3a0dbe01-366d-40c0-85db-87f1516ceb31",
+        "chatSessionId": "sess_76752477-5252-4f6d-8557-ddaed09dfce2",
+        "timestamp": 1786621819456
+      },
+      {
+        "executionId": "3a0dbe01-366d-40c0-85db-87f1516ceb31",
+        "chatSessionId": "sess_76752477-5252-4f6d-8557-ddaed09dfce2",
+        "timestamp": 1786632022526
+      }
+    ],
+    "4.5.7 Documentation is clear and references CWE-327": [
+      {
+        "executionId": "3a0dbe01-366d-40c0-85db-87f1516ceb31",
+        "chatSessionId": "sess_76752477-5252-4f6d-8557-ddaed09dfce2",
+        "timestamp": 1786621819561
+      },
+      {
+        "executionId": "3a0dbe01-366d-40c0-85db-87f1516ceb31",
+        "chatSessionId": "sess_76752477-5252-4f6d-8557-ddaed09dfce2",
+        "timestamp": 1786632022964
+      }
+    ],
+    "3. Implement CWE-327 fix for weak password hashing": [
+      {
+        "executionId": "3a0dbe01-366d-40c0-85db-87f1516ceb31",
+        "chatSessionId": "sess_76752477-5252-4f6d-8557-ddaed09dfce2",
+        "timestamp": 1786623922410
+      }
+    ],
+    "4. Comprehensive verification and documentation checkpoint": [
+      {
+        "executionId": "3a0dbe01-366d-40c0-85db-87f1516ceb31",
+        "chatSessionId": "sess_76752477-5252-4f6d-8557-ddaed09dfce2",
+        "timestamp": 1786631770477
+      }
+    ]
+  }
+}
